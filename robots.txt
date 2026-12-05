@@ -1,5 +1,7 @@
-# Replace https://yourdomain.com with your live HTTPS domain before deploying
+
+# Lizard Web Solution - Robots.txt
+
 User-agent: *
 Allow: /
 
-Sitemap: https://yourdomain.com/sitemap.xml
+Sitemap: https://lizard-solution.vercel.app/sitemap.xml
