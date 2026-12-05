@@ -1,0 +1,5 @@
+# Clean static host fallback and HTTPS / non-www helper rules (Netlify / Cloudflare Pages compatible)
+/home / 301
+/services /#services 301
+/contact /#contact-enquiry 301
+/* /404.html 404

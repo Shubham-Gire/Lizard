@@ -1,0 +1,5 @@
+# Replace https://yourdomain.com with your live HTTPS domain before deploying
+User-agent: *
+Allow: /
+
+Sitemap: https://yourdomain.com/sitemap.xml
